@@ -1,0 +1,19 @@
+import datetime
+
+def main():
+    print("Hello! This is my GitHub demo program.")
+    print("This program demonstrates Tasks 3-5 of the GitHub activity.")
+
+    # Task 4 changes
+    print("Change 1 (Task 4): Added a greeting message for the user.")
+    print("Change 2 (Task 4): Displaying today's date to show dynamic content.")
+
+    today = datetime.date.today()
+    print(f"Today's date is: {today}")
+
+    # Task 5 changes
+    print("Change 3 (Task 5): Added a farewell message.")
+    print("Change 4 (Task 5): Added instructions to exit the program.")
+
+if __name__ == "__main__":
+    main()
